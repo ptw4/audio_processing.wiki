@@ -1,0 +1,3 @@
+Here I will be posting information pertaining to the usage of my project code.
+
+Each subfolder in this repository will have at least an explanation on how the code is meant to be used, but may also include some explanation on my development process or the theory behind what was designed. I try as much as possible to design my code independent from any other projects that have been written to accomplish the same task, though if I do take any code from another project I will be sure to cite it explicitly. I do have two partners on this project, and any adjustments they make should be visible from the revision history.
